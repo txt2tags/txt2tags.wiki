@@ -1,5 +1,3 @@
-If you have any doubt, please contact Aurelio: [mailto:verde@aurelio.net](mailto:verde@aurelio.net), [@aureliojargas](http://twitter.com/aureliojargas), or aureliojargas (Google Talk).
-
 # Before you start #
 
 Make sure you have the newest code:
@@ -13,9 +11,9 @@ svn update
   * Feel free to add a new target.
   * Feel free to add a new rule.
   * Do not submit two or more different issues in a single commit. If you want to fix two bugs, make two separated commits.
-  * Do not use short options (like -s, -c) for new features. Talk to Aurelio if you think the feature is important enough to deserve a short option.
-  * Talk to Aurelio before adding a new mark, %%macro or %!command, they may violate the KISS principle.
-  * If your patch is complex or may alter txt2tags in a substancial way, talk to Aurelio first -- KISS principle under attack! :)
+  * Do not use short options (like -s, -c) for new features. Talk to maintainers if you think the feature is important enough to deserve a short option.
+  * Talk to maintainers before adding a new mark, %%macro or %!command, they may violate the KISS principle.
+  * If your patch is complex or may alter txt2tags in a substancial way, talk to maintainers first -- KISS principle under attack! :)
   * If you have an incomplete or unstable work to commit, create a new branch. See instructions at this page.
 
 # Coding style #
