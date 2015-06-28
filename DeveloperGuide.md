@@ -1,18 +1,15 @@
 # Before you start #
 
-Make sure you have the newest code:
+Read the [GitHub article about Pull Requests](https://help.github.com/articles/using-pull-requests/). That's the preferred way to contribute.
 
-```
-svn update
-```
 
 # Good Practices #
 
   * Feel free to add a new target.
   * Feel free to add a new rule.
   * Do not submit two or more different issues in a single commit. If you want to fix two bugs, make two separated commits.
-  * Do not use short options (like -s, -c) for new features. Talk to maintainers if you think the feature is important enough to deserve a short option.
-  * Talk to maintainers before adding a new mark, %%macro or %!command, they may violate the KISS principle.
+  * Do not use short options (like `-s`, `-c`) for new features. Talk to maintainers if you think the feature is important enough to deserve a short option.
+  * Talk to maintainers before adding a new mark, `%%macro` or `%!command`, they may violate the KISS principle.
   * If your patch is complex or may alter txt2tags in a substancial way, talk to maintainers first -- KISS principle under attack! :)
   * If you have an incomplete or unstable work to commit, create a new branch. See instructions at this page.
 
@@ -76,15 +73,15 @@ Also, check if your code is ok:
 Make sure you're changing just what you meant to.
 
 ```
-svn diff
+git diff
 ```
 
 Tip: Use your text editor to review the changes with nice colors:
 
 ```
-svn diff | vim -     # Vim
+git diff | vim -     # Vim
 
-svn diff | mate      # TextMate
+git diff | mate      # TextMate
 ```
 
 ## 4. Compose the log message ##
@@ -99,13 +96,13 @@ If you're changing a specific target, prefix the message with it. Example:
 
   * **DocBook:** Now special chars are escaped: &, <, >
 
-If you're closing an issue, append this to the end of your message: (closes issue N), where N is the issue number. Example:
+If you're closing an issue, append this to the end of your message: (closes #N), where N is the issue number. Example:
 
-  * DocBook: Now special chars are escaped: &, <, > **(closes [issue 86](https://code.google.com/p/txt2tags/issues/detail?id=86))**
+  * DocBook: Now special chars are escaped: &, <, > **(closes #86)**
 
-If you're referring to changes made in another commit, use rNN where NN is the revision number. Example:
+If you're referring to changes made in another commit, use the commit hash. Example:
 
-  * HTML: Fixing bold tag to respect changes made in **[r78](https://code.google.com/p/txt2tags/source/detail?r=78)**.
+  * HTML: Fixing bold tag to respect changes made in **bc439b73**
 
 If you're adding a new target, follow this format:
 
@@ -122,38 +119,5 @@ If you're adding an extra, like text editor syntax files, add the prefix extra:
 
   * **extra:** Added syntax file for "le" text editor
 
-## 5. Everything is ok? Make the commit ##
 
-```
-svn commit -m "Your nice detailed log message"
-```
-
-# Branches #
-
-Branches are used as a separate area where you can refine your work until it's stable and ready for production (trunk).
-
-When you have a new idea or feature to experiment, first create a new branch then add your code to it. When you think it's ready, merge the branch changes into trunk.
-
-## Create a branch ##
-
-To create a branch it's just a single command line, you don't even need to have a local copy of trunk. This was the command I used to create the python3 branch:
-
-```
-svn copy https://txt2tags.googlecode.com/svn/trunk/ \
-        https://txt2tags.googlecode.com/svn/branches/python3 \
-        -m "Creating a branch of trunk for code compatible with Python 3."
-```
-
-Just change "python3" and the log message and the new branch is done.
-
-## Checkout your new branch ##
-
-Checkout the new branch you just created so you can work on it:
-
-```
-svn checkout https://txt2tags.googlecode.com/svn/branches/python3/ python3 --username aureliojargas
-```
-
-Of course, change "python3" and "aureliojargas" by your own data.
-
-Happy coding! :)
+## Happy coding! :)
